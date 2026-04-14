@@ -1,0 +1,17 @@
+# Nix build artifacts
+result
+result-*
+
+# Secrets (managed by sops-nix, never committed in plaintext)
+secrets/*.yaml
+secrets/*.json
+!secrets/.sops.yaml
+
+# Editor artifacts
+.direnv/
+.envrc
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
